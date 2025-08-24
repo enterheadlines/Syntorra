@@ -1,0 +1,2 @@
+# Syntorra
+The internet, Simplfied
